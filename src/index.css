@@ -1,0 +1,10 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-bus {
+  background-image: url('/images/banner6(1).jpg');
+  background-size: cover;
+  background-position: center;
+}
